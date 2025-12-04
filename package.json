@@ -20,5 +20,8 @@
     "eslint-config-next": "14.0.0",
     "postcss": "^8.4.31",
     "tailwindcss": "^3.3.0"
-  }
+  },
+  "devDependencies": {
+    "@types/node": "^20.xx.x",
+    "@types/react": "^18.x.x"
 }
